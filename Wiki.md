@@ -6,7 +6,10 @@ For example, if you used the default distro name (xWSL) the command would be:
 
 `LXrunoffline.exe ui -n xWSL`
 
-Remove the two desktop icons and the uninstall is complete.
+- Remove the two desktop icons
+- Remove the Scheduled Task
+
+Uninstall is complete.
 
 
 
