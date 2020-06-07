@@ -1,0 +1,14 @@
+xWSL wiki!
+
+Uninstallation:
+
+Stop the LXSSManager service in Windows and use the bundled [LXrunoffline](https://github.com/DDoSolitary/LxRunOffline) binary (or download it separately) to uninstall.  
+
+For example, if you used the default distro name (xWSL) the command would be:
+
+`LXrunoffline.exe ui -n xWSL`
+
+Remove the two desktop icons and the uninstall is complete.
+
+
+
