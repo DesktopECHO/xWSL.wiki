@@ -1,5 +1,3 @@
-xWSL wiki!
-
 Uninstallation:
 
 Stop the LXSSManager service in Windows and use the bundled [LXrunoffline](https://github.com/DDoSolitary/LxRunOffline) binary (or download it separately) to uninstall.  
